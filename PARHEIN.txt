@@ -1,0 +1,16 @@
+RIAZ APPS - ASAAN GUIDE
+
+A) Pehli dafa publish karna
+1. github.com par account banayein aur "Public" repository banayein.
+2. ZIP kholein. "Add file > Upload files" se andar ki sab files aur folders daalein, phir "Commit changes".
+3. Settings > Pages > "Deploy from a branch" > main, / (root) > Save.
+
+B) Website pehle se online hai to
+apps.json upload NA karein, warna aap ki apps ki list khali ho jayegi. Baqi files upload karein.
+
+C) Token banana
+GitHub Settings > Developer settings > Fine-grained tokens. Sirf yehi repository chunein,
+"Contents: Read and write" dein. Token kisi ko na bhejein.
+
+D) Admin panel
+Website ke address ke aakhir mein admin.html likhein. Kaam ke baad "Bahar Niklein" dabayein.

@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="ur-Latn">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="robots" content="noindex">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'none'; connect-src https://api.github.com">
+<meta name="referrer" content="no-referrer">
+<title>Riaz Apps Admin</title><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<h1>Riaz Apps Admin</h1><p><a href="index.html">Website dekhein</a></p>
+<h2>1. GitHub se jurein</h2>
+<form class="box" id="login">
+<input id="owner" required placeholder="GitHub username">
+<input id="repo" required placeholder="Repository ka naam">
+<input id="branch" required value="main" placeholder="Branch">
+<input id="token" type="password" autocomplete="new-password" required placeholder="GitHub token">
+<button class="btn">Jurein</button>
+</form>
+<p id="msg" class="empty" role="status">Pehle GitHub se jurein.</p>
+<div id="panel" hidden>
+<p><button class="btn del" id="out" type="button">Bahar Niklein (token mitayein)</button></p>
+<h2 id="ft">2. Nayi app shamil karein</h2>
+<form class="box" id="appf">
+<input id="name" required placeholder="App ka naam">
+<input id="version" required placeholder="Version, maslan 1.0">
+<select id="category"></select>
+<textarea id="description" required rows="4" placeholder="App ki tafseel"></textarea>
+<label>Icon (tasveer)<input id="icon" type="file" accept="image/*"></label>
+<label>Screenshots (zyada se zyada 5)<input id="shots" type="file" accept="image/*" multiple></label>
+<label class="check"><input id="noshots" type="checkbox"> Purane screenshots hata dein</label>
+<label>APK file<input id="apk" type="file" accept=".apk"></label>
+<button class="btn" id="save">Mehfooz Karein</button>
+<button class="btn alt" type="reset">Saaf Karein</button>
+</form>
+<h2>Mojooda apps</h2><div id="list" class="grid"></div>
+<h2>Rabte ki tafseel</h2>
+<form class="box" id="sitef"><input id="email" type="email" placeholder="Email"><input id="whatsapp" placeholder="WhatsApp number, maslan 923001234567"><button class="btn">Rabta Mehfooz Karein</button></form>
+</div>
+</main>
+<script src="admin.js"></script>
+</body>
+</html>
